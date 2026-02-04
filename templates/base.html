@@ -1,0 +1,33 @@
+{{define "base"}}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{block "title" .}}Inventario{{end}}</title>
+    <script src="https://unpkg.com/htmx.org@1.9.11"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        nav a {
+            margin-right: 1rem;
+        }
+        main {
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+    </nav>
+    <main>
+        {{block "content" .}}{{end}}
+    </main>
+</body>
+</html>
+{{end}}
